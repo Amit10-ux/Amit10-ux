@@ -1,4 +1,4 @@
-# 💫 About Me:
+# ABOUT ME:
 🎯 I’m currently working on<br>Scalable software and hardware-integrated projects, with a strong focus on AI-powered applications, IoT systems, and real-world problem solving.<br><br>🤝 I’m looking to collaborate on<br>Open-source projects in AI, automation, IoT, and full-stack development—especially ideas that solve practical, high-impact problems rather than demo-only concepts.<br><br>🛠️ I’m looking for help with<br>System design best practices, production-grade deployments, and refining ideas into scalable, real-world products.<br><br>🌱 I’m currently learning<br>Advanced backend architecture, AI model integration, system optimization, and clean engineering practices for scalable applications.<br><br>💬 Ask me about<br>AI-based applications, IoT prototyping, project architecture, hackathon strategies, and turning ideas into working products.<br><br>⚡ Fun fact<br>I care more about execution and results than flashy ideas—and I ship what I start.
 
 
